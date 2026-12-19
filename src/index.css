@@ -1,0 +1,7 @@
+@import 'modern-normalize';
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f4f6f8;
+  color: #1a1a1a;
+}
